@@ -1,0 +1,24 @@
+{
+  "title": "Conditional scalar bounds from four doublets in the three-dimensional O(2) bootstrap — computational companion",
+  "upload_type": "software",
+  "version": "R4-RC1",
+  "creators": [
+    {
+      "name": "Strinz, Will",
+      "orcid": "0009-0007-7682-8284"
+    }
+  ],
+  "description": "Verification code, integer witnesses, exact interval and spin checks, and authenticated reports for conditional scalar bounds in three-dimensional O(2) four-doublet crossing. Theorem 5 proves three sufficient signed charged-scalar moment conditions, with ordinary or central conformal-block weights and explicitly delimited external intervals. The companion includes a finite degree-37 feasibility calculation under enlarged neutral support. It establishes no full crossing solution and makes no unconditional inference about helium. The manuscript and source are included. See the README inside the replay ZIP for recorded, targeted and full arithmetic replay modes. The MIT License applies to the original verification code, including the nested Python sources. The original manuscript, documentation, reports and certificate data are licensed under CC BY 4.0. Third-party works retain their own terms.",
+  "keywords": [
+    "mathematical physics",
+    "conformal bootstrap",
+    "three-dimensional O(2) symmetry",
+    "crossing symmetry",
+    "scalar spectrum",
+    "computer-assisted proof",
+    "interval arithmetic"
+  ],
+  "access_right": "open",
+  "language": "eng",
+  "license": "mit"
+}
